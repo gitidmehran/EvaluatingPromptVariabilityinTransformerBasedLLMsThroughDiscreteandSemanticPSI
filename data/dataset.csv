@@ -1,0 +1,101 @@
+id,task,input,label
+boolq_001,BoolQ,did henry die in once upon a time,no
+boolq_002,BoolQ,can i use a tracfone with straight talk service,no
+boolq_003,BoolQ,has any nba team ever come back from 3-0 in playoffs,no
+boolq_004,BoolQ,netball can you shoot from outside the circle,no
+boolq_005,BoolQ,is the schwarzschild radius the same as the event horizon,yes
+boolq_006,BoolQ,is shark tank a copy of dragons den,yes
+boolq_007,BoolQ,is there a difference between kava and kava kava,no
+boolq_008,BoolQ,has a mlb game ever ended in a tie,yes
+boolq_009,BoolQ,can there be a hurricane in the pacific ocean,yes
+boolq_010,BoolQ,is season 5 the last season of young and hungry,yes
+boolq_011,BoolQ,can you use wood bats in college baseball,yes
+boolq_012,BoolQ,does the mississippi river flow into the ocean,yes
+boolq_013,BoolQ,can you only move the king in check,yes
+boolq_014,BoolQ,have the nashville predators won the stanley cup,no
+boolq_015,BoolQ,is national guard boot camp the same as army,yes
+boolq_016,BoolQ,does shaving your head make lice go away,yes
+boolq_017,BoolQ,is gulf of guinea a body of water,yes
+boolq_018,BoolQ,can you go to north korea on holiday,yes
+boolq_019,BoolQ,is a baccalaureate degree the same as a bachelor's,yes
+boolq_020,BoolQ,is there a toll from oakland to san francisco,yes
+boolq_021,BoolQ,does the sale of goods act apply to commercial contracts,yes
+boolq_022,BoolQ,is there a women's fifa world cup,yes
+boolq_023,BoolQ,is leatherface a prequel to texas chainsaw massacre,yes
+boolq_024,BoolQ,is the law hill in dundee a volcano,yes
+boolq_025,BoolQ,can a computer beat a human at poker,yes
+boolq_026,BoolQ,is the book congo based on a true story,no
+boolq_027,BoolQ,can you practice law without a law degree,yes
+boolq_028,BoolQ,the walking dead do they ever find sophia,yes
+boolq_029,BoolQ,is den haag the same as the hague,yes
+boolq_030,BoolQ,can you drive to polar bear provincial park,no
+boolq_031,BoolQ,is insulation tape the same as electrical tape,yes
+boolq_032,BoolQ,is there such a thing as salt poisoning,yes
+boolq_033,BoolQ,can a us president have more than 2 terms,no
+boolq_034,BoolQ,is it illegal to count cards in las vegas,no
+boolq_035,BoolQ,are there red light cameras for left turns,no
+boolq_036,BoolQ,jumanji welcome to the jungle is it a sequel,yes
+boolq_037,BoolQ,can you go inside the ball at epcot,yes
+boolq_038,BoolQ,is pokemon mystery dungeon explorers of the sky the same as time and darkness,no
+boolq_039,BoolQ,does paper beat rock in rock paper scissors,yes
+boolq_040,BoolQ,is percy jackson the only son of poseidon,no
+boolq_041,BoolQ,is m butterfly the same as madame butterfly,no
+boolq_042,BoolQ,do they sell lottery tickets in new york,yes
+boolq_043,BoolQ,is transit number the same as routing number,no
+boolq_044,BoolQ,is the lost symbol a sequel to the da vinci code,yes
+boolq_045,BoolQ,can a black bear and brown bear mate,yes
+boolq_046,BoolQ,is blackhawk and central city the same place,no
+boolq_047,BoolQ,is tokyo skytree is the tallest tower in the world,yes
+boolq_048,BoolQ,are lymph nodes part of the endocrine system,no
+boolq_049,BoolQ,is a raccoon a member of the bear family,no
+boolq_050,BoolQ,are prime minister's questions known in advance,no
+boolq_051,BoolQ,has the indy 500 ever been rained out,yes
+boolq_052,BoolQ,do male and female angler fish fuse together,yes
+boolq_053,BoolQ,is a statement the same as a sentence,no
+boolq_054,BoolQ,do jim and pam get together on the office,yes
+boolq_055,BoolQ,is a 3 way bulb the same as dimmable,no
+boolq_056,BoolQ,can a supreme court decision be challenged in india,yes
+boolq_057,BoolQ,is canada in the 2018 soccer world cup,no
+boolq_058,BoolQ,does pete's dragon die in the movie,no
+boolq_059,BoolQ,diabetes mellitus is a disease associated with the inadequate secretion or action of adh,no
+boolq_060,BoolQ,do the great lakes connected to the ocean,yes
+boolq_061,BoolQ,is india a member of the commonwealth of nations,yes
+boolq_062,BoolQ,are there any toll roads in new mexico,no
+boolq_063,BoolQ,did they have helicopters in world war two,yes
+boolq_064,BoolQ,is there a terminal velocity in a vacuum,yes
+boolq_065,BoolQ,has there ever been a perfect game in the world series,yes
+boolq_066,BoolQ,are sweet potatos and yams the same thing,no
+boolq_067,BoolQ,was the united states involved in desert storm yes no,yes
+boolq_068,BoolQ,has a team won a superbowl at home,no
+boolq_069,BoolQ,was back to the future 1 and 2 filmed at the same time,no
+boolq_070,BoolQ,is it possible to be allergic to perfume,yes
+boolq_071,BoolQ,is a puma the same as a mountain lion,yes
+boolq_072,BoolQ,was maude a spin off of all in the family,yes
+boolq_073,BoolQ,is sam's club and costco the same company,no
+boolq_074,BoolQ,have the cowboys ever beat the steelers in a superbowl,yes
+boolq_075,BoolQ,is butane gas the same as calor gas,yes
+boolq_076,BoolQ,most genetic disorders are covered by single genes inherited in mendelian fashion,yes
+boolq_077,BoolQ,is there a difference between cougars and mountain lions,no
+boolq_078,BoolQ,did monk ever solve his wife's case,yes
+boolq_079,BoolQ,is westminster abbey in the church of england,yes
+boolq_080,BoolQ,will there be a season 2 of legion,yes
+boolq_081,BoolQ,is it illegal to drink alcohol in bangladesh,no
+boolq_082,BoolQ,do the angles of a triangle always equal 180,yes
+boolq_083,BoolQ,is there such a thing as a blue rose,yes
+boolq_084,BoolQ,was cape fear based on a true story,no
+boolq_085,BoolQ,is scotland still part of the european union,no
+boolq_086,BoolQ,does the united states belong to the european union,no
+boolq_087,BoolQ,is a rook the same as a crow,no
+boolq_088,BoolQ,can the president of the united states declare war,no
+boolq_089,BoolQ,does indiana have a stand your ground law,yes
+boolq_090,BoolQ,do you have to get corsages at homecoming,no
+boolq_091,BoolQ,can you use both hands to dribble in basketball,yes
+boolq_092,BoolQ,have the rangers ever won the world series,no
+boolq_093,BoolQ,is 1 pound the same as 1 dollar,no
+boolq_094,BoolQ,do cate and ryan get married in life unexpected,yes
+boolq_095,BoolQ,was the battle of gettysburg the bloodiest battle of the civil war,yes
+boolq_096,BoolQ,is belfast city airport the same as george best airport,yes
+boolq_097,BoolQ,is 7 days in entebbe based on a true story,yes
+boolq_098,BoolQ,are they making a game of thrones game,yes
+boolq_099,BoolQ,is the horse from black stallion still alive,no
+boolq_100,BoolQ,is the bourne series based on a true story,no
